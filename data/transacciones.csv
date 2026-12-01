@@ -1,0 +1,16 @@
+cliente_id,fecha,tipo,descripcion,monto
+#0001-V-12345678,2026-01-15,Ingreso,Venta de tortas de jamón,150.00
+#0001-V-12345678,2026-01-20,Egreso,Pago de renta al Señor Barriga,120.50
+#0001-V-12345678,2026-02-03,Egreso,Compra de bolillos,45.00
+#0002-V-18765432,2026-01-10,Ingreso,Mesada de Doña Florinda,800.00
+#0002-V-18765432,2026-01-28,Egreso,Compra de pelota de fútbol,350.00
+#0003-V-20123456,2026-02-01,Ingreso,Ahorro de la Chilindrina,250.00
+#0003-V-20123456,2026-02-05,Egreso,Compra de muñeca,78.00
+#0003-V-20123456,2026-02-12,Egreso,Regalo para el Chavo,15.00
+#0004-V-15987654,2026-01-05,Ingreso,Trabajo de plomería,300.00
+#0004-V-15987654,2026-02-10,Egreso,Pago de renta al Señor Barriga,200.00
+#0005-V-11223344,2026-01-18,Ingreso,Renta del cuarto al Señor Barriga,1200.00
+#0005-V-11223344,2026-01-25,Egreso,Compra de vestido nuevo,200.00
+#0005-V-11223344,2026-02-14,Egreso,Café con el Profesor Jirafales,85.75
+#0006-V-99887766,2026-01-20,Ingreso,Sueldo de profesor,1500.00
+#0006-V-99887766,2026-02-16,Egreso,Ramo de flores para Doña Florinda,300.00
